@@ -1,0 +1,56 @@
+[
+  {
+    "id": "kipjes-onderzetters",
+    "naam": "Kipjes onderzetters",
+    "categorie": "Glas onderzetters",
+    "omschrijving": "Een vrolijke set handgehaakte kipjes die ieder drankje nét wat gezelliger maakt.",
+    "prijs": "€ 12,50",
+    "afbeelding": "images/kipjes-onderzetters.jpg",
+    "marktplaatsUrl": "https://www.marktplaats.nl/"
+  },
+  {
+    "id": "tulpen-onderzetters",
+    "naam": "Tulpen onderzetters met mandje",
+    "categorie": "Glas onderzetters",
+    "omschrijving": "Zes zachte tulpenonderzetters met een bijpassend mandje. Een boeketje dat altijd mooi blijft.",
+    "prijs": "€ 22,50",
+    "afbeelding": "images/tulpen-onderzetters.jpg",
+    "marktplaatsUrl": "https://www.marktplaats.nl/"
+  },
+  {
+    "id": "boekenlegger-bloem",
+    "naam": "Boekenlegger met bloem",
+    "categorie": "Boekenleggers",
+    "omschrijving": "Een lieve, platte boekenlegger met gehaakte bloem. Mooi als klein cadeautje voor een boekenliefhebber.",
+    "prijs": "€ 7,50",
+    "afbeelding": "images/boekenlegger-bloem.jpg",
+    "marktplaatsUrl": "https://www.marktplaats.nl/"
+  },
+  {
+    "id": "gehaakte-tas",
+    "naam": "Gehaakte tas",
+    "categorie": "Tassen & manden",
+    "omschrijving": "Een stevige en ruime tas van katoengaren. Verkrijgbaar in verschillende kleurencombinaties.",
+    "prijs": "Vanaf € 39,50",
+    "afbeelding": "images/gehaakte-tas.jpg",
+    "marktplaatsUrl": "https://www.marktplaats.nl/"
+  },
+  {
+    "id": "gehaakt-mandje",
+    "naam": "Gehaakt mandje",
+    "categorie": "Tassen & manden",
+    "omschrijving": "Een zacht maar stevig opbergmandje voor de badkamer, babykamer of al je kleine spulletjes.",
+    "prijs": "Vanaf € 17,50",
+    "afbeelding": "images/gehaakt-mandje.jpg",
+    "marktplaatsUrl": "https://www.marktplaats.nl/"
+  },
+  {
+    "id": "kleding-op-aanvraag",
+    "naam": "Handgemaakt kledingstuk",
+    "categorie": "Kleding op aanvraag",
+    "omschrijving": "Een uniek vest, trui of ander kledingstuk, afgestemd op jouw maat, stijl en favoriete kleuren.",
+    "prijs": "Prijs op aanvraag",
+    "afbeelding": "images/kleding-op-aanvraag.jpg",
+    "marktplaatsUrl": "https://www.marktplaats.nl/"
+  }
+]

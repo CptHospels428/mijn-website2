@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vraag een persoonlijk haakwerk aan bij Haakatelier De Rooie Deksel.">
+  <meta name="theme-color" content="#fffaf3">
+  <title>Op maat aanvragen | Haakatelier De Rooie Deksel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Naar de inhoud</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Haakatelier De Rooie Deksel, home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M12 30c-4-9 2-20 13-20 10 0 16 9 13 18-3 10-16 13-24 7"/><path d="M18 14c8 2 14 8 17 16M12 22c9 0 17 4 22 11M15 34c2-8 10-15 20-16"/><path d="M10 36c7-1 10 2 15 5"/></svg></span>
+        <span><strong>De Rooie Deksel</strong><small>haakatelier</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span class="sr-only">Menu openen</span><span></span><span></span><span></span></button>
+      <nav id="main-nav" class="main-nav" aria-label="Hoofdnavigatie">
+        <a href="index.html">Home</a><a href="producten.html">Producten</a><a class="active" href="aanvragen.html" aria-current="page">Op maat</a><a class="button button-small" href="#aanvraagformulier">Doe een aanvraag</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero request-hero">
+      <div class="container narrow reveal">
+        <p class="eyebrow"><span>✿</span> Speciaal voor jou</p>
+        <h1>Jouw idee, <em>met de hand gemaakt</em></h1>
+        <p>Een bijzondere kleur, een persoonlijk cadeau of een groter project? Deel je wensen. Je krijgt altijd eerst een vrijblijvende reactie.</p>
+      </div>
+    </section>
+
+    <section class="section request-section">
+      <div class="container request-grid">
+        <div class="form-card reveal">
+          <div class="form-heading"><span>01</span><div><h2>Vertel me jouw idee</h2><p>Hoe meer je deelt, hoe beter ik met je mee kan denken.</p></div></div>
+          <form id="aanvraagformulier">
+            <div class="form-row">
+              <div class="field"><label for="naam">Naam <span>*</span></label><input id="naam" name="naam" type="text" autocomplete="name" required placeholder="Jouw naam"></div>
+              <div class="field"><label for="email">E-mailadres <span>*</span></label><input id="email" name="email" type="email" autocomplete="email" required placeholder="jij@voorbeeld.nl"></div>
+            </div>
+            <div class="field">
+              <label for="product">Gewenst product <span>*</span></label>
+              <select id="product" name="product" required>
+                <option value="">Kies een product…</option>
+                <option>Kipjes onderzetters</option><option>Tulpen onderzetters met mandje</option><option>Boekenlegger met bloem</option><option>Gehaakte tas</option><option>Gehaakt mandje</option><option>Kledingstuk op aanvraag</option><option>Anders, namelijk…</option>
+              </select>
+            </div>
+            <div class="field"><label for="omschrijving">Omschrijving <span>*</span></label><textarea id="omschrijving" name="omschrijving" rows="5" required placeholder="Vertel iets over de vorm, het formaat, voor wie het is…"></textarea><small>Je kunt later altijd nog een voorbeeldfoto meesturen.</small></div>
+            <div class="field"><label for="kleuren">Gewenste kleuren</label><input id="kleuren" name="kleuren" type="text" placeholder="Bijvoorbeeld: oudroze, crème en saliegroen"></div>
+            <div class="form-row">
+              <div class="field"><label for="deadline">Gewenste deadline</label><input id="deadline" name="deadline" type="date"></div>
+              <div class="field"><label for="budget">Budget</label><div class="input-prefix"><span>€</span><input id="budget" name="budget" type="number" min="0" step="5" placeholder="Bijv. 40"></div></div>
+            </div>
+            <label class="checkbox-field"><input type="checkbox" required><span>Ik begrijp dat dit een vrijblijvende aanvraag is en nog geen bestelling. <b>*</b></span></label>
+            <button class="button form-submit" type="submit">Verstuur aanvraag per e-mail <span aria-hidden="true">→</span></button>
+            <p id="form-status" class="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <aside class="request-aside">
+          <div class="contact-card reveal">
+            <p class="eyebrow">Liever direct contact?</p>
+            <h2>Stuur gerust een berichtje</h2>
+            <p>Voor een eerste vraag of als je liever even overlegt, kun je me ook direct bereiken.</p>
+            <a class="contact-button whatsapp" data-whatsapp-link href="#"><span class="contact-icon" aria-hidden="true">✆</span><span><strong>WhatsApp</strong><small>Meestal snel antwoord</small></span><b aria-hidden="true">→</b></a>
+            <a class="contact-button email" data-email-link href="mailto:voorbeeld@email.nl"><span class="contact-icon" aria-hidden="true">✉</span><span><strong>E-mail</strong><small data-email-text>voorbeeld@email.nl</small></span><b aria-hidden="true">→</b></a>
+          </div>
+
+          <div class="steps-card reveal">
+            <h2>Zo werkt het</h2>
+            <ol>
+              <li><span>1</span><div><strong>Jij deelt je idee</strong><small>Via het formulier, WhatsApp of e-mail.</small></div></li>
+              <li><span>2</span><div><strong>We stemmen alles af</strong><small>Kleuren, formaat, prijs en planning.</small></div></li>
+              <li><span>3</span><div><strong>Ik ga voor je aan de slag</strong><small>Met aandacht, wol en veel plezier.</small></div></li>
+            </ol>
+          </div>
+          <p class="privacy-note reveal">♡ Je gegevens worden alleen gebruikt om op je aanvraag te reageren.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">♥</span><span><strong>De Rooie Deksel</strong><small>haakatelier</small></span></a><p>Vrolijke haakwerkjes, met de hand en met liefde gemaakt.</p></div>
+      <div><h2>Ontdek</h2><a href="producten.html">Producten</a><a href="aanvragen.html">Op maat aanvragen</a></div>
+      <div><h2>Contact</h2><a data-email-link href="mailto:voorbeeld@email.nl">voorbeeld@email.nl</a><a data-whatsapp-link href="#">WhatsApp</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span data-current-year></span> Haakatelier De Rooie Deksel</span><span>Met liefde gemaakt in Nederland ♡</span></div>
+  </footer>
+</body>
+</html>

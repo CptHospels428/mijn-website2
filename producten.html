@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bekijk alle handgemaakte haakproducten van Haakatelier De Rooie Deksel.">
+  <meta name="theme-color" content="#fffaf3">
+  <title>Producten | Haakatelier De Rooie Deksel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Naar de inhoud</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Haakatelier De Rooie Deksel, home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M12 30c-4-9 2-20 13-20 10 0 16 9 13 18-3 10-16 13-24 7"/><path d="M18 14c8 2 14 8 17 16M12 22c9 0 17 4 22 11M15 34c2-8 10-15 20-16"/><path d="M10 36c7-1 10 2 15 5"/></svg></span>
+        <span><strong>De Rooie Deksel</strong><small>haakatelier</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span class="sr-only">Menu openen</span><span></span><span></span><span></span></button>
+      <nav id="main-nav" class="main-nav" aria-label="Hoofdnavigatie">
+        <a href="index.html">Home</a><a class="active" href="producten.html" aria-current="page">Producten</a><a href="aanvragen.html">Op maat</a><a class="button button-small" href="aanvragen.html">Doe een aanvraag</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container narrow reveal">
+        <p class="eyebrow"><span>✿</span> Met zorg gemaakt</p>
+        <h1>Voor ieder wat <em>liefs</em></h1>
+        <p>Bekijk de collectie handgemaakte haakwerkjes. Omdat alles met de hand wordt gemaakt, kan ieder exemplaar nét een beetje anders zijn.</p>
+      </div>
+      <span class="page-hero-doodle" aria-hidden="true">⌁</span>
+    </section>
+
+    <section class="section product-section">
+      <div class="container">
+        <div class="product-toolbar reveal">
+          <div class="filters" role="group" aria-label="Filter producten op categorie">
+            <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">Alles</button>
+            <button class="filter-button" type="button" data-filter="Glas onderzetters" aria-pressed="false">Onderzetters</button>
+            <button class="filter-button" type="button" data-filter="Boekenleggers" aria-pressed="false">Boekenleggers</button>
+            <button class="filter-button" type="button" data-filter="Tassen & manden" aria-pressed="false">Tassen & manden</button>
+            <button class="filter-button" type="button" data-filter="Kleding op aanvraag" aria-pressed="false">Kleding</button>
+          </div>
+          <p id="product-count" class="product-count" aria-live="polite"></p>
+        </div>
+
+        <div id="product-grid" class="product-grid" aria-live="polite" aria-busy="true">
+          <div class="loading-state"><span class="loading-yarn" aria-hidden="true"></span><p>De mooiste haakwerkjes worden opgehaald…</p></div>
+        </div>
+        <noscript><p class="notice">Schakel JavaScript in om de productcollectie te bekijken.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section product-note-section">
+      <div class="container">
+        <div class="product-note reveal">
+          <span aria-hidden="true">♡</span>
+          <div><h2>Niet gevonden wat je zoekt?</h2><p>Veel is mogelijk in een andere kleur, maat of uitvoering. Vertel me jouw idee en ik denk met je mee.</p></div>
+          <a class="button" href="aanvragen.html">Vraag iets op maat aan</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">♥</span><span><strong>De Rooie Deksel</strong><small>haakatelier</small></span></a><p>Vrolijke haakwerkjes, met de hand en met liefde gemaakt.</p></div>
+      <div><h2>Ontdek</h2><a href="producten.html">Producten</a><a href="aanvragen.html">Op maat aanvragen</a></div>
+      <div><h2>Contact</h2><a data-email-link href="mailto:voorbeeld@email.nl">voorbeeld@email.nl</a><a data-whatsapp-link href="#">WhatsApp</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span data-current-year></span> Haakatelier De Rooie Deksel</span><span>Met liefde gemaakt in Nederland ♡</span></div>
+  </footer>
+</body>
+</html>
